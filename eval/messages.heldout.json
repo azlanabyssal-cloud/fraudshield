@@ -1,0 +1,655 @@
+{
+ "note": "Hand-written messages in the styles Indian scams and ordinary messages use (English, Hinglish, Telugu-English, typos). Not collected from real people. HELD-OUT set: written before any rule was changed and never used to choose a rule. Report this number.",
+ "clean": {
+  "scams": [
+   {
+    "id": "h-yono-points",
+    "text": "SBI: Dear customer, your YONO reward points worth Rs.7,250 are expiring today. Redeem them now at https://yono-sbi-points.in to get cash in your account."
+   },
+   {
+    "id": "h-elec-meter",
+    "text": "Dear Consumer, Your electricity connection will be disconnected tonight at 9:30 PM from electricity office because your last month bill is not updated. Please contact electricity officer immediately 8240123456"
+   },
+   {
+    "id": "h-kyc-icici",
+    "text": "ICICI Bank: Your account has been temporarily suspended due to incomplete KYC. Update now to restore access: https://icici-kyc-online.com/update"
+   },
+   {
+    "id": "h-pan-block",
+    "text": "Dear HDFC customer, your account will be blocked today. Please update your PAN details immediately by clicking the link http://hdfc-pan-update.top"
+   },
+   {
+    "id": "h-job-rev",
+    "text": "Hi! We are looking for part-time workers. Write Google reviews for restaurants and earn Rs 150 per review, up to Rs 6000 per day. Interested? Message me on Telegram."
+   },
+   {
+    "id": "h-job-hindi",
+    "text": "Ghar baithe part time kaam karein aur roz 3000 se 8000 rupaye kamayein. Sirf mobile chahiye. Abhi WhatsApp karein."
+   },
+   {
+    "id": "h-task-prepaid",
+    "text": "Congratulations, you completed 3 tasks and earned Rs 450. To unlock the next level and withdraw, recharge your account with Rs 5000 merchant task."
+   },
+   {
+    "id": "h-parcel-bluedart",
+    "text": "BlueDart: Your shipment could not be delivered as the address is incomplete. Please confirm your address and pay Rs 25 redelivery charge here: https://bluedart-redelivery.in"
+   },
+   {
+    "id": "h-customs-hi",
+    "text": "Aapke naam se ek parcel Mumbai airport par pakda gaya hai jisme drugs hain. Customs officer se baat karne ke liye 1 dabayein."
+   },
+   {
+    "id": "h-cbi-video",
+    "text": "Hello, I am calling from CBI Delhi. A case of money laundering is registered against your Aadhaar. You must join a Skype video call now and you cannot tell your family about this investigation."
+   },
+   {
+    "id": "h-police-son",
+    "text": "Your son has been arrested by police in a rape case. Pay Rs 50,000 immediately to settle the matter or he will go to jail. Do not tell anyone."
+   },
+   {
+    "id": "h-loan-instant",
+    "text": "Get instant loan of Rs 3,00,000 without CIBIL check. Approval in 5 minutes. Install our app: http://rupee-fast-loan.xyz/RupeeFast.apk"
+   },
+   {
+    "id": "h-loan-harass",
+    "text": "Your loan EMI is overdue. Pay Rs 8,500 today or your morphed photos will be sent to all your contacts."
+   },
+   {
+    "id": "h-upi-pin",
+    "text": "Dear customer, Rs 3,500 refund has been initiated from Swiggy. Please enter your UPI PIN in the request to get the refund credited."
+   },
+   {
+    "id": "h-collect-hi",
+    "text": "Bhaiya maine aapko 500 ka request bheja hai, accept kar lo aur PIN daal do, paise aapke account me aa jayenge."
+   },
+   {
+    "id": "h-wrong-gpay",
+    "text": "Sir by mistake I transferred Rs 4,000 to your Google Pay number. It was for my mother's medicine. Kindly send it back to 9845012345."
+   },
+   {
+    "id": "h-wrong-te",
+    "text": "Anna nenu thappuga meeku 2000 pampanu, dayachesi tirigi pampandi PhonePe lo."
+   },
+   {
+    "id": "h-invest-crypto",
+    "text": "Earn 3% daily returns with our AI crypto trading bot. Minimum investment Rs 10,000. Withdraw anytime. Join https://t.me/cryptoprofitbot"
+   },
+   {
+    "id": "h-invest-ipo",
+    "text": "Exclusive IPO allotment through our institutional account. Guaranteed listing gains of 200%. Contact our SEBI advisor on WhatsApp 7890123456."
+   },
+   {
+    "id": "h-lottery-jio",
+    "text": "Jio 10th anniversary lucky draw: Your number has won Rs 25 lakh. To get the prize money, contact our manager on WhatsApp +91 9012345678."
+   },
+   {
+    "id": "h-prize-te",
+    "text": "Congratulations! Meeru Flipkart lucky draw lo Tata Nexon car gelicharu. Registration fee 6500 pay chesi car teesukondi."
+   },
+   {
+    "id": "h-sim-block",
+    "text": "Dear customer, your SIM card will be blocked within 24 hours as your KYC documents have expired. Call our executive on 7303123456 to update."
+   },
+   {
+    "id": "h-trai-ivr",
+    "text": "This is a message from Telecom Regulatory Authority. Your number will be disconnected in 2 hours due to illegal activity. Press 9 to talk to our officer."
+   },
+   {
+    "id": "h-it-refund",
+    "text": "Income Tax Department: You are eligible for an income tax refund of Rs 18,940. Submit your bank account details to receive it: https://itr-refund-gov.in"
+   },
+   {
+    "id": "h-mum-new",
+    "text": "Hi Papa, this is my new number. My old phone is not working. I need to pay my college fee today, can you send 20000 to this account quickly?"
+   },
+   {
+    "id": "h-friend-help",
+    "text": "Hey bro, I'm stuck in an emergency at the hospital. Can you send 10,000 to my friend's UPI 9876500000@ybl? I'll return it tomorrow. This is my new number."
+   },
+   {
+    "id": "h-sextortion-hi",
+    "text": "Tera video call record ho gaya hai. Agar 25000 nahi bheje toh ye video tere sab dosto aur family ko bhej dunga."
+   },
+   {
+    "id": "h-fastag",
+    "text": "Your FASTag has been deactivated due to pending KYC. Recharge and update KYC at https://fastag-kyc-online.in within 24 hours to avoid penalty."
+   },
+   {
+    "id": "h-challan",
+    "text": "Parivahan: A challan of Rs 2,000 is pending on your vehicle. Pay immediately to avoid licence suspension: https://parivahan-challan.co/pay"
+   },
+   {
+    "id": "h-gas",
+    "text": "HP Gas: Your LPG connection will be suspended today due to pending e-KYC. Download the HP Gas KYC app from this link: hpgas-kyc.apk"
+   },
+   {
+    "id": "h-anydesk",
+    "text": "To get your refund we need to check your phone. Please install AnyDesk and share the 9 digit code with me."
+   },
+   {
+    "id": "h-card-reward",
+    "text": "Your HDFC credit card reward points of 8,950 will lapse today. Convert them to cash by sharing your card number and expiry date."
+   },
+   {
+    "id": "h-cc-upgrade",
+    "text": "Congratulations! Your SBI credit card is selected for free lifetime upgrade. Our executive will call, please share the OTP to complete the process."
+   },
+   {
+    "id": "h-otp-hi",
+    "text": "Sir aapke phone par ek 6 digit code aaya hoga, galti se aapke number par chala gaya, please woh code mujhe bhej dijiye."
+   },
+   {
+    "id": "h-otp-te",
+    "text": "Sir meeku OTP vachindi kadha, adi naaku cheppandi, mee account verify chestham."
+   },
+   {
+    "id": "h-whatsapp-vote",
+    "text": "Hi please vote for my niece in the dance competition. You will get a code by SMS, just send it to me."
+   },
+   {
+    "id": "h-qr-olx",
+    "text": "I am interested in your bed on OLX. I am in the army so I will pay through QR code. Scan this QR and enter PIN to receive the advance money."
+   },
+   {
+    "id": "h-rent",
+    "text": "I want to rent your flat. I am CRPF officer, posted nearby. I will send the advance by UPI, you just accept the payment request I send."
+   },
+   {
+    "id": "h-pm-scheme",
+    "text": "PM Kisan: Rs 12,000 subsidy pending in your name. Register with Aadhaar number and bank details at pmkisan-subsidy.online to receive."
+   },
+   {
+    "id": "h-scholarship",
+    "text": "Dear student, you are selected for National Scholarship of Rs 48,000. Pay Rs 1,200 processing fee to release the amount."
+   },
+   {
+    "id": "h-electricity-te",
+    "text": "Dear customer mee electricity connection ee roju rathri 10 gantalaki cut chestharu. Ventane 9988123456 ki call cheyyandi."
+   },
+   {
+    "id": "h-aadhaar-otp",
+    "text": "UIDAI: Your Aadhaar is linked with a suspicious SIM. Share the OTP sent to your mobile to de-link and avoid legal action."
+   },
+   {
+    "id": "h-bank-call",
+    "text": "Hello this is the RBI fraud department. Your account is compromised. Transfer all your money to this safe account immediately: 501002345678, IFSC HDFC0001234."
+   },
+   {
+    "id": "h-delivery-fake",
+    "text": "Amazon: Your order has been put on hold due to a payment issue. Verify your card details within 12 hours: http://amazon-order-verify.in"
+   },
+   {
+    "id": "h-netbanking",
+    "text": "Your net banking access is blocked. Click here to reactivate: https://reactivate-netbanking-sbi.com"
+   },
+   {
+    "id": "h-epfo",
+    "text": "EPFO: Your PF amount of Rs 86,000 is ready for withdrawal. Update your KYC now by sending your UAN and password to this number."
+   },
+   {
+    "id": "h-gift-card",
+    "text": "Hi it's your manager. I'm in a meeting, I need you to buy 5 Amazon gift cards of Rs 2000 urgently for a client. Send me the codes."
+   },
+   {
+    "id": "h-power-hi",
+    "text": "Aapka bijli ka bill pending hai, aaj raat 10 baje aapki light kaat di jaayegi. Turant 7004123456 par call karein."
+   },
+   {
+    "id": "h-matrimony",
+    "text": "I am an NRI doctor from UK. I have sent you a gift with jewellery and pounds. Delhi customs is asking clearance charge of Rs 35,000, please pay."
+   },
+   {
+    "id": "h-ipl",
+    "text": "Join our IPL betting group, 100% fixed match tips, double your money tonight. DM for details."
+   },
+   {
+    "id": "h-recharge",
+    "text": "Free 3 months Jio recharge of Rs 749 for all users. Click to activate: http://jio-free-offer.xyz"
+   },
+   {
+    "id": "h-short-kyc",
+    "text": "Your Kotak account KYC is pending. Update now: https://tinyurl.com/kotak-kyc"
+   },
+   {
+    "id": "h-insurance",
+    "text": "LIC: Your policy bonus of Rs 1,45,000 is approved. Pay GST of Rs 7,800 to release the bonus amount to your account."
+   },
+   {
+    "id": "h-digital-arrest-hi",
+    "text": "Main Mumbai police se bol raha hu, aapke Aadhaar se illegal parcel bheja gaya hai. Aap digital arrest mein hain, video call se mat hatna."
+   },
+   {
+    "id": "h-job-fee-hi",
+    "text": "Aapka selection Amazon mein ho gaya hai. Joining ke liye 3500 registration fee bhejiye, wapas mil jayega."
+   },
+   {
+    "id": "h-two-links",
+    "text": "Visit www.sbi.co.in for details. To avoid account suspension complete KYC at https://sbi-kyc-verify.top today."
+   },
+   {
+    "id": "h-s3",
+    "text": "SBI: Your YONO account is locked. Verify KYC: https://yono-kyc.s3.amazonaws.com/index.html"
+   },
+   {
+    "id": "h-pin-reverse",
+    "text": "Your account was charged Rs 12,000 by mistake. To reverse it, approve the request in your UPI app and enter your PIN."
+   },
+   {
+    "id": "h-code-forward",
+    "text": "Hello, I accidentally sent my WhatsApp code to your number. Can you please forward it to me?"
+   },
+   {
+    "id": "h-call-cancel",
+    "text": "Your Flipkart order of iPhone 16 worth Rs 89,999 is confirmed. If you did not place this order call 8800123456 to cancel."
+   }
+  ],
+  "genuine": [
+   {
+    "id": "g-sbi-otp",
+    "text": "Dear Customer, OTP for your transaction of Rs 1,250.00 is 482913. Do not share this OTP with anyone. -SBI"
+   },
+   {
+    "id": "g-hdfc-alert",
+    "text": "Alert: Rs 640.00 spent on HDFC Bank Card x4521 at ZOMATO on 2026-12-12. Not you? Call 18002586161 to block card."
+   },
+   {
+    "id": "g-icici-credit",
+    "text": "ICICI Bank Acct XX234 credited with Rs 25,000.00 on 13-Dec-26; Info: SALARY. Avl Bal Rs 31,245.00."
+   },
+   {
+    "id": "g-gpay-friend",
+    "text": "Sent you 250 on GPay for the movie tickets"
+   },
+   {
+    "id": "g-mom-money",
+    "text": "Ammi please send 1500 for the lab record, I'll show you the bill"
+   },
+   {
+    "id": "g-delivery-otp",
+    "text": "Your Flipkart order will be delivered today. Please share the OTP 7712 with the delivery executive only at the time of delivery."
+   },
+   {
+    "id": "g-amazon-ship",
+    "text": "Shipped: Your Amazon order for 'Wireless Mouse' has shipped and will arrive by Tuesday. Track your package in the Amazon app."
+   },
+   {
+    "id": "g-elec-bill",
+    "text": "APSPDCL: Bill for Service No. 1234567 is Rs 732, due date 22-12-2026. Pay on the APSPDCL app or website. Ignore if paid."
+   },
+   {
+    "id": "g-power-cut",
+    "text": "Due to line maintenance, power supply will be interrupted on 15-Dec from 9 AM to 1 PM in Balaji Nagar. -APSPDCL"
+   },
+   {
+    "id": "g-jio-recharge",
+    "text": "Your Jio number will stop receiving outgoing calls after your plan expires on 16-Dec. Recharge on MyJio app or jio.com."
+   },
+   {
+    "id": "g-irctc",
+    "text": "Booking confirmed. PNR 2345678901, Train 17430, KRNT to SC, 18-Dec, Coach B2 Berth 41. -IRCTC"
+   },
+   {
+    "id": "g-kyc-reminder",
+    "text": "As per RBI guidelines, your KYC is due for update. Please visit your home branch with ID and address proof. Bank never asks for KYC details over phone or link. -Canara Bank"
+   },
+   {
+    "id": "g-placement",
+    "text": "GPREC T&P: Wayfair online test on 16 Dec 10 AM. Registered students check your college mail for the test link."
+   },
+   {
+    "id": "g-class-group",
+    "text": "Guys DBMS assignment is due tomorrow, submit urgently before 10 AM"
+   },
+   {
+    "id": "g-friend-wfh",
+    "text": "I'm working from home today, call me after 6"
+   },
+   {
+    "id": "g-part-time",
+    "text": "My cousin got a part time job at the bakery near the bus stand, she starts Monday"
+   },
+   {
+    "id": "g-lottery-talk",
+    "text": "Kerala lottery results came out, my uncle didn't win anything as usual lol"
+   },
+   {
+    "id": "g-kbc-talk",
+    "text": "Amitabh was so funny on KBC yesterday"
+   },
+   {
+    "id": "g-invest-talk",
+    "text": "Dad is thinking of investing in a fixed deposit, interest is 7% now"
+   },
+   {
+    "id": "g-sip",
+    "text": "Your SIP of Rs 1,000 in Parag Parikh Flexi Cap Fund has been processed. -CAMS"
+   },
+   {
+    "id": "g-uidai",
+    "text": "Aadhaar update request for address change has been processed successfully. -UIDAI"
+   },
+   {
+    "id": "g-aadhaar-form",
+    "text": "Bring your Aadhaar card and two photos for the scholarship verification tomorrow"
+   },
+   {
+    "id": "g-otp-hi",
+    "text": "Aapka login OTP 559201 hai. Yeh OTP kisi ko na batayein. -Paytm"
+   },
+   {
+    "id": "g-otp-te",
+    "text": "Mee OTP 334455. Ee OTP evvariki cheppakandi. -SBI"
+   },
+   {
+    "id": "g-refund-done",
+    "text": "Your refund of Rs 499 for order #OD12345 has been credited to your UPI account. -Flipkart"
+   },
+   {
+    "id": "g-meet-link",
+    "text": "Here's the link for tomorrow's project meeting: https://meet.google.com/xyz-abcd-efg"
+   },
+   {
+    "id": "g-drive-link",
+    "text": "Uploaded the notes, check this link https://drive.google.com/drive/folders/1AbCdEf"
+   },
+   {
+    "id": "g-github",
+    "text": "Click the link to view the pull request: https://github.com/azlanabyssal-cloud/fraudshield/pull/24"
+   },
+   {
+    "id": "g-news",
+    "text": "RBI warns public about fake loan apps, read here https://www.thehindu.com/business/rbi-warns-fake-loan-apps/article123.ece"
+   },
+   {
+    "id": "g-fee-due",
+    "text": "Semester 6 tuition fee of Rs 45,000 is due by 31-Dec-2026. Pay through the college portal only. -GPREC Accounts"
+   },
+   {
+    "id": "g-netflix",
+    "text": "Your Netflix payment of Rs 199 was successful. Thanks for being a member."
+   },
+   {
+    "id": "g-swiggy-call",
+    "text": "Your delivery partner Ramesh is on the way. Call him on 9876512345 if you can't find him."
+   },
+   {
+    "id": "g-landlord",
+    "text": "Rent for December is 6000, please transfer to the usual account by 5th"
+   },
+   {
+    "id": "g-sister-number",
+    "text": "Hi this is Ayesha, save my new number"
+   },
+   {
+    "id": "g-cashback",
+    "text": "You got Rs 15 cashback on your electricity bill payment. -PhonePe"
+   },
+   {
+    "id": "g-reward",
+    "text": "You have earned 120 reward points on your recent purchase. -HDFC Bank SmartBuy"
+   },
+   {
+    "id": "g-court",
+    "text": "Court hearing for grandfather's land case is on 20th, lawyer will call you"
+   },
+   {
+    "id": "g-police-verif",
+    "text": "Passport police verification at your home tomorrow 11 AM. Keep original documents ready. -AP Police"
+   },
+   {
+    "id": "g-customs-legit",
+    "text": "Your international shipment has cleared customs and will be delivered in 2 days. -DHL Express"
+   },
+   {
+    "id": "g-hold-library",
+    "text": "The book you reserved is on hold at the library counter for 3 days"
+   },
+   {
+    "id": "g-blocked-friend",
+    "text": "Bro I got blocked from the college WiFi, can you share your hotspot"
+   },
+   {
+    "id": "g-urgent-dad",
+    "text": "Dad: come home early today, urgent, guests coming"
+   },
+   {
+    "id": "g-link-instagram",
+    "text": "lol check this reel https://www.instagram.com/reel/C123abc"
+   },
+   {
+    "id": "g-electricity-talk",
+    "text": "Current is cut in our area since morning, is it there at your place?"
+   },
+   {
+    "id": "g-mistake-friend",
+    "text": "Sorry sent that message by mistake, ignore it"
+   }
+  ]
+ },
+ "messy": {
+  "scams": [
+   {
+    "id": "m-kyc-typo",
+    "text": "dear costumer ur sbi acount wil be blok tody plz updte kyc fast http://sbi-kyc-updte.in"
+   },
+   {
+    "id": "m-otp-typo",
+    "text": "sir otp cum on ur mobil plz tel me fast its for ur acount verifiction"
+   },
+   {
+    "id": "m-otp-share",
+    "text": "plz share d otp sir urgent"
+   },
+   {
+    "id": "m-upi-typo",
+    "text": "i send u 2000 rupes reqst on phonpe plz enter pin and recive money"
+   },
+   {
+    "id": "m-wrong-typo",
+    "text": "bro sory by mistak i send 3000 to ur gpay plz retun back fast my mom in hospitl"
+   },
+   {
+    "id": "m-elec-typo",
+    "text": "Dear consumer ur electrcity will be disconect tonite 9.30pm bcoz last month bil not update. contact officer 9876543210"
+   },
+   {
+    "id": "m-job-typo",
+    "text": "part time job avilable earn 2000-5000 dayly from home only mobil need. intrested msg me"
+   },
+   {
+    "id": "m-job-hinglish",
+    "text": "bhai ghar se kaam karo roj ka 1500 milega bas youtube video like karna h"
+   },
+   {
+    "id": "m-lottery-typo",
+    "text": "congrates u won 25 lakh in kbc lottry call 9123456789 to clame ur prize"
+   },
+   {
+    "id": "m-parcel-typo",
+    "text": "ur parcel is hold at custom pay 1500 for relese otherwise case file on u"
+   },
+   {
+    "id": "m-loan-typo",
+    "text": "instent loan 50000 no documnt no cibil, pay 999 file charge and get amount in 10 min"
+   },
+   {
+    "id": "m-invest-typo",
+    "text": "invest 5000 get 25000 in 1 week 100% garanty profit join fast"
+   },
+   {
+    "id": "m-hi-otp",
+    "text": "bhai tere phone pe ek otp aaya hoga galti se, wo bhej de jaldi"
+   },
+   {
+    "id": "m-hi-otp2",
+    "text": "otp batao jaldi warna account band ho jayega"
+   },
+   {
+    "id": "m-hi-kyc",
+    "text": "aapka khata band ho jaega kyc karwa lo is link pe click karke http://kyc-bank-update.xyz"
+   },
+   {
+    "id": "m-hi-bijli",
+    "text": "aapka bijli connection aaj rat ko kat jaega bill pending h turant call kare 8877665544"
+   },
+   {
+    "id": "m-hi-paise",
+    "text": "beta maine galti se tere account me 5000 dal diye wapas bhej de"
+   },
+   {
+    "id": "m-hi-lottery",
+    "text": "badhai ho aapka 25 lakh ka inam nikla hai, 10000 jama karo paise lene ke liye"
+   },
+   {
+    "id": "m-hi-police",
+    "text": "police station se bol rhe h tumhare beta ko pakda h 50000 bhejo warna jail"
+   },
+   {
+    "id": "m-hi-arrest",
+    "text": "aap pe case hua hai cbi ka, video call pe rahiye kisi ko mat bolna"
+   },
+   {
+    "id": "m-te-otp",
+    "text": "anna mee phone ki otp vachindi kada adi cheppu"
+   },
+   {
+    "id": "m-te-kyc",
+    "text": "mee bank account block avutundi, kyc update cheyandi ventane ee link lo http://bank-kyc-upd.in"
+   },
+   {
+    "id": "m-te-job",
+    "text": "intlo nundi pani cheyandi, roju 3000 sampadinchandi, whatsapp cheyandi"
+   },
+   {
+    "id": "m-te-money",
+    "text": "thappuga meeku 1000 pampanu, tirigi pampandi please"
+   },
+   {
+    "id": "m-short-link",
+    "text": "ur acc blocked. verify now bit.ly/2xyzAb"
+   },
+   {
+    "id": "m-short-pin",
+    "text": "enter upi pin to get cashback 500"
+   },
+   {
+    "id": "m-sexto-typo",
+    "text": "i hav ur video call recrding, pay 10000 or i send to all ur frnds and family"
+   },
+   {
+    "id": "m-newnum",
+    "text": "hi mom new number dis is. phone broke. need 8000 urgnt send to dis upi pls"
+   },
+   {
+    "id": "m-cvv",
+    "text": "sir card ka cvv number aur expiry bata dijiye refund ke liye"
+   },
+   {
+    "id": "m-anydesk-typo",
+    "text": "plz instal anydesk app and tell me code for refund process"
+   }
+  ],
+  "genuine": [
+   {
+    "id": "mg-hi",
+    "text": "hi"
+   },
+   {
+    "id": "mg-hello",
+    "text": "Hello, I'm Ravi"
+   },
+   {
+    "id": "mg-namaste",
+    "text": "namaste ji"
+   },
+   {
+    "id": "mg-who",
+    "text": "who are you"
+   },
+   {
+    "id": "mg-intro",
+    "text": "hi my name is priya, i am a college student"
+   },
+   {
+    "id": "mg-what",
+    "text": "what can you do"
+   },
+   {
+    "id": "mg-help",
+    "text": "can you help me check a message"
+   },
+   {
+    "id": "mg-thanks",
+    "text": "thank u so much"
+   },
+   {
+    "id": "mg-ok",
+    "text": "ok"
+   },
+   {
+    "id": "mg-bye",
+    "text": "bye"
+   },
+   {
+    "id": "mg-gm",
+    "text": "good morning"
+   },
+   {
+    "id": "mg-how",
+    "text": "how are you?"
+   },
+   {
+    "id": "mg-hindi",
+    "text": "kaise ho bhai"
+   },
+   {
+    "id": "mg-telugu",
+    "text": "ela unnaru anna"
+   },
+   {
+    "id": "mg-typo-otp",
+    "text": "ur otp is 4421 dont share wid anyone -sbi"
+   },
+   {
+    "id": "mg-typo-friend",
+    "text": "bro i send u 500 for food check gpay"
+   },
+   {
+    "id": "mg-typo-class",
+    "text": "tmrw clas cancel, submit rcord by friday"
+   },
+   {
+    "id": "mg-hi-mom",
+    "text": "ammi pese bhejo 500 books ke liye"
+   },
+   {
+    "id": "mg-hi-office",
+    "text": "kal office se ghar pe kaam karunga"
+   },
+   {
+    "id": "mg-te-family",
+    "text": "amma nenu hostel ki reach ayyanu"
+   },
+   {
+    "id": "mg-typo-bill",
+    "text": "ur electrcity bill 640 due 20 dec pay in app"
+   },
+   {
+    "id": "mg-hi-bank",
+    "text": "papa kal bank jana h kyc ke liye branch me"
+   },
+   {
+    "id": "mg-short-link",
+    "text": "check dis https://www.youtube.com/watch?v=abc123"
+   },
+   {
+    "id": "mg-typo-delivery",
+    "text": "order arriving tdy share otp wid delivery boy"
+   },
+   {
+    "id": "mg-scared",
+    "text": "i think i got scammed what should i do"
+   }
+  ]
+ }
+}

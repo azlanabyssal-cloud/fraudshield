@@ -20,6 +20,7 @@
     "motion:build": "node scripts/build_motion.js",
     "motion:check": "node scripts/build_motion.js --check",
     "lint": "eslint . --max-warnings 0",
+    "eval": "node scripts/eval_sets.js",
     "check": "npm run lint && npm run site:check && npm run brand:check && npm run motion:check && npm run model:lineage:check && npm test",
     "field:analyze": "node field/analyze.js",
     "bench:ocr": "node scripts/browser/ocr.js",

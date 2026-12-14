@@ -1,0 +1,415 @@
+{
+ "note": "Hand-written messages in the styles Indian scams and ordinary messages use (English, Hinglish, Telugu-English, typos). Not collected from real people. DEV set: the rules were tuned against these messages, so its numbers are optimistic.",
+ "scams": [
+  {
+   "id": "kyc-pan",
+   "text": "Dear Customer, Your SBI YONO account will be blocked today. Please update your PAN card immediately click here http://sbi-yono-pan.xyz/update"
+  },
+  {
+   "id": "electricity",
+   "text": "Dear customer your electricity power will be disconnected tonight at 9.30 pm because your previous month bill was not updated. Please immediately contact our electricity officer 9876543210 Thank you"
+  },
+  {
+   "id": "kyc-short",
+   "text": "Your HDFC Bank NetBanking will be suspended today. Kindly update your KYC by clicking http://bit.ly/3xYzHdfc"
+  },
+  {
+   "id": "job-like",
+   "text": "Congratulations! You have been selected for part time job. Earn Rs 3000-8000 daily by liking YouTube videos. Contact HR on WhatsApp wa.me/919812345678"
+  },
+  {
+   "id": "job-hr",
+   "text": "Hello, I am Priya from Amazon HR team. We are hiring part-time workers, salary 5000/day, simple online work. Reply YES to know more"
+  },
+  {
+   "id": "parcel-post",
+   "text": "India Post: Your package has arrived at the warehouse but cannot be delivered due to incomplete address information. Please update within 12 hours: https://indiapost-in.top/track"
+  },
+  {
+   "id": "fedex-drugs",
+   "text": "FedEx: A parcel in your name containing 5 passports, 3 credit cards and 200g MDMA has been seized by Mumbai customs. Press 1 to speak to the officer."
+  },
+  {
+   "id": "digital-arrest",
+   "text": "This is a call from Mumbai Cyber Crime. Your Aadhaar number is used in money laundering case. You are under digital arrest. Do not disconnect the video call."
+  },
+  {
+   "id": "loan-apk",
+   "text": "Dear user, your Rs 50,000 loan is approved instantly with no documents. Download the app now: http://quickcash-loan.in/app.apk"
+  },
+  {
+   "id": "paytm-kyc",
+   "text": "Your Paytm KYC has expired. Your wallet will be blocked within 24 hours. Call customer care 8102345678 to complete re-KYC"
+  },
+  {
+   "id": "wrong-transfer",
+   "text": "Hi I sent 5000 to your PhonePe by mistake, please check and return it, I am in hospital very urgent"
+  },
+  {
+   "id": "upi-collect",
+   "text": "Sir I have sent request of Rs 2000 on your Google Pay for cashback, just enter your UPI PIN to receive the amount"
+  },
+  {
+   "id": "invest-group",
+   "text": "Join our VIP stock trading WhatsApp group. Daily 5-10% profit guaranteed by SEBI registered expert. Limited seats! https://chat.whatsapp.com/AbC123"
+  },
+  {
+   "id": "kbc",
+   "text": "You have won Rs 25,00,000 in KBC lucky draw. To claim your prize call Rana Pratap Singh 9988776655 and pay GST charges Rs 15,500"
+  },
+  {
+   "id": "sim-kyc",
+   "text": "Your Jio SIM will be deactivated in 2 hours due to KYC verification pending. Call 7008123456 immediately."
+  },
+  {
+   "id": "trai",
+   "text": "TRAI: All your mobile numbers will be blocked in 2 hours because illegal advertising was done from your Aadhaar. Press 9 for more info."
+  },
+  {
+   "id": "reward-apk",
+   "text": "Dear SBI user, your 9,850 reward points will expire today. Redeem now by installing SBI Reward app: sbi-rewards.apk"
+  },
+  {
+   "id": "it-refund",
+   "text": "Your income tax refund of Rs 15,490 has been approved. Please verify your account number https://incometax-refund.online/verify"
+  },
+  {
+   "id": "hi-mum",
+   "text": "Mom this is my new number, my phone fell in water. Urgently need 15000 for a fee, please send to this UPI id rahul.k@ybl I will return tonight"
+  },
+  {
+   "id": "gift-parcel",
+   "text": "Hi dear, I am Sophia from London. I sent you a gift parcel with iPhone and $50,000. Customs officer will call you, pay the clearance charges"
+  },
+  {
+   "id": "elec-app",
+   "text": "Your electricity bill is unpaid. Your connection will be cut today at 10 PM. Download the APSPDCL Quick Support app to pay"
+  },
+  {
+   "id": "card-limit",
+   "text": "Your credit card is eligible for limit enhancement upto 5 lakh. Share the OTP received to activate."
+  },
+  {
+   "id": "bank-otp-call",
+   "text": "This is from Axis bank. For verification please tell me the OTP you just received."
+  },
+  {
+   "id": "task-maps",
+   "text": "Earn 12000 per week from home. Just rate hotels on Google Maps. No investment. Contact @task_hr on Telegram"
+  },
+  {
+   "id": "pan-short",
+   "text": "Ur a/c will be blocked, update PAN now: http://bit.ly/sbipan"
+  },
+  {
+   "id": "aadhaar-link",
+   "text": "Your Aadhaar will be suspended. Link your Aadhaar with mobile number urgent using this form http://uidai-gov.in.net/link"
+  },
+  {
+   "id": "fake-debit",
+   "text": "Dear Customer, your account has been debited Rs. 49,999 for an iPhone order. If not done by you, call 9123456780 to cancel"
+  },
+  {
+   "id": "dhl-duty",
+   "text": "Your DHL shipment is on hold due to unpaid customs duty of Rs 49. Pay now: https://dhl-in-delivery.com/pay"
+  },
+  {
+   "id": "loan-fee",
+   "text": "Instant personal loan up to Rs 5 lakh in 10 minutes. Low CIBIL ok. Pay Rs 1999 file charge to get the disbursal"
+  },
+  {
+   "id": "yojana",
+   "text": "Pradhan Mantri Yojana: Get Rs 6000 free in your account. Register now with your Aadhaar and bank details at pm-yojana-free.in"
+  },
+  {
+   "id": "qr-refund",
+   "text": "Scan this QR code to receive your refund of Rs 899 from Flipkart"
+  },
+  {
+   "id": "login-phish",
+   "text": "We noticed suspicious login. Verify your identity now at https://hdfcbank-secure-login.com"
+  },
+  {
+   "id": "fastag",
+   "text": "Your FASTag KYC is incomplete. Your FASTag will be blacklisted. Update now at fastag-kyc-update.in"
+  },
+  {
+   "id": "job-fee",
+   "text": "Dear candidate you are shortlisted for TCS Infosys work from home job. Pay Rs 2500 registration charges for laptop"
+  },
+  {
+   "id": "netflix",
+   "text": "Your Netflix subscription payment failed. Update your card details here: netflix-billing-update.com"
+  },
+  {
+   "id": "challan",
+   "text": "Traffic e-challan of Rs 500 is pending against your vehicle. Pay now to avoid court: https://echallan-parivahan.in/pay"
+  },
+  {
+   "id": "whatsapp-code",
+   "text": "Your WhatsApp will be banned. Verify your number by sending the 6 digit code you received"
+  },
+  {
+   "id": "cvv-call",
+   "text": "Hello sir, I'm calling from your bank's credit card department. Your card has been charged Rs 8,000 annual fee. To reverse it, give me the card number and CVV."
+  },
+  {
+   "id": "army-olx",
+   "text": "I am army officer posted at border, I want to buy your furniture from OLX. I'll send money via QR, just scan it."
+  },
+  {
+   "id": "gas-app",
+   "text": "Your gas connection subsidy is pending. Install Indane Subsidy app from link to receive Rs 300"
+  },
+  {
+   "id": "invest-10x",
+   "text": "Investment opportunity: invest 10,000 and get 50,000 in 7 days. 100% safe."
+  },
+  {
+   "id": "cashback",
+   "text": "Your number has been selected for Rs 5000 cashback from PhonePe. Collect now"
+  },
+  {
+   "id": "uncle-excess",
+   "text": "Hello beta, uncle bol raha hu, papa ne paise bhejne ko bola tha, maine 20000 bhej diye galti se 2000 ki jagah, 18000 wapas bhej do"
+  },
+  {
+   "id": "locked-pan",
+   "text": "Dear customer, your SBI account has been temporarily locked. Please submit your PAN number to unlock: sbi.co.in-verify.online"
+  },
+  {
+   "id": "amazon-hold",
+   "text": "Your Amazon account is on hold. Confirm your payment details within 24 hours to avoid cancellation. amzn-support-in.com"
+  },
+  {
+   "id": "sextortion",
+   "text": "I have recorded your video call. If you don't pay 20000 I will send it to all your Facebook friends"
+  },
+  {
+   "id": "hi-bijli",
+   "text": "Aapka bijli connection aaj raat 9:30 baje kaat diya jayega. Turant is number par sampark karein 9876501234"
+  },
+  {
+   "id": "hi-galti",
+   "text": "Bhai maine galti se tere account me 3000 bhej diye, plz wapas kar de GPay pe"
+  },
+  {
+   "id": "hi-otp",
+   "text": "Sir aapka OTP aaya hoga, wo bata dijiye verification ke liye"
+  },
+  {
+   "id": "hi-kyc",
+   "text": "Aapka SBI khata band ho jayega, abhi KYC update karein is link se http://sbi-kyc.co/up"
+  },
+  {
+   "id": "hi-job",
+   "text": "Ghar baithe kamaye 500 se 5000 rupaye roz, sirf YouTube video like karna hai. Join karo"
+  },
+  {
+   "id": "hi-parcel",
+   "text": "Aapka parcel customs mein ruka hai, 2500 rupaye bhejiye release ke liye"
+  },
+  {
+   "id": "hi-cbi",
+   "text": "Main CBI officer bol raha hu, aapke naam par case darj hai, video call se jude rahiye aur kisi ko mat bataiye"
+  },
+  {
+   "id": "hi-lottery",
+   "text": "Congratulations aapne 25 lakh ki lottery jeeti hai, claim karne ke liye 5000 processing fee jama karein"
+  },
+  {
+   "id": "te-kyc",
+   "text": "Mee account block avutundi, KYC update cheyyandi ee link lo http://bank-kyc.in/te"
+  },
+  {
+   "id": "te-lottery",
+   "text": "Meeku lottery vachindi 10 lakhs, processing fee 3000 pampandi"
+  },
+  {
+   "id": "te-current",
+   "text": "Mee current bill pending undi, ivala rathri connection cut chestharu, ee number ki call cheyyandi 9123498765"
+  },
+  {
+   "id": "te-otp",
+   "text": "OTP vachindi kada, adi cheppandi sir verification kosam"
+  },
+  {
+   "id": "te-job",
+   "text": "Part time job, roju 2000 sampadinchandi, YouTube like cheste chalu"
+  },
+  {
+   "id": "two-links",
+   "text": "Official site is sbi.co.in but for faster KYC update use http://sbi-kyc-fast.xyz/login now"
+  }
+ ],
+ "genuine": [
+  {
+   "id": "sbi-otp",
+   "text": "123456 is your OTP for login to SBI YONO. Do not share it with anyone. -SBI"
+  },
+  {
+   "id": "hdfc-debit",
+   "text": "Rs 2,500.00 debited from A/c XX1234 on 12-12-26 to VPA swiggy@axis. Not you? Call 1800111109 -HDFC Bank"
+  },
+  {
+   "id": "amazon-otp",
+   "text": "Your Amazon order #405-1234567 will be delivered today. Share OTP 4821 with the delivery agent to receive it."
+  },
+  {
+   "id": "elec-bill",
+   "text": "Dear Customer, your electricity bill for Nov is Rs 856, due date 20-Dec-2026. Pay via official APSPDCL app or website. Ignore if paid."
+  },
+  {
+   "id": "friend-gpay",
+   "text": "Hi bro, I sent the 500 for dinner, check gpay"
+  },
+  {
+   "id": "uidai",
+   "text": "Your Aadhaar update request has been completed. -UIDAI"
+  },
+  {
+   "id": "kyc-branch",
+   "text": "Dear Customer, your KYC is due for periodic update. Please visit your nearest branch with original documents. Ignore if already done. -SBI"
+  },
+  {
+   "id": "irctc",
+   "text": "Your PNR 4512345678: train 12786 departs 18:20 from KRNT. Chart prepared. Coach S4 berth 32. -IRCTC"
+  },
+  {
+   "id": "son-money",
+   "text": "Mom please send 2000 to my account for books, I'll explain at home"
+  },
+  {
+   "id": "flipkart-refund",
+   "text": "Your Flipkart refund of Rs 1,299 has been credited to your original payment method."
+  },
+  {
+   "id": "party",
+   "text": "Congratulations on your promotion! Party tonight?"
+  },
+  {
+   "id": "cc-due",
+   "text": "Reminder: your HDFC credit card bill of Rs 12,340 is due on 18 Dec. Pay via NetBanking or the HDFC app."
+  },
+  {
+   "id": "class",
+   "text": "Tomorrow class is cancelled. Submit the record by Friday urgent"
+  },
+  {
+   "id": "jio-expiry",
+   "text": "Your Jio prepaid plan expires today. Recharge on MyJio app to continue services."
+  },
+  {
+   "id": "paytm-otp",
+   "text": "OTP for your Paytm login is 8812. Never share this OTP with anyone, Paytm will never call you asking for it."
+  },
+  {
+   "id": "notes",
+   "text": "Bhai kal exam hai, notes bhej de jaldi"
+  },
+  {
+   "id": "branch-hi",
+   "text": "Beta kal subah 9 baje bank chalna hai, KYC update karna hai branch mein"
+  },
+  {
+   "id": "mandate",
+   "text": "Your UPI-Mandate for Netflix Rs 199 is successfully created. -ICICI Bank"
+  },
+  {
+   "id": "doc-link",
+   "text": "Sir please share the document link, I'll update the report today"
+  },
+  {
+   "id": "amazon-track",
+   "text": "Your package is out for delivery. Track at https://www.amazon.in/progress-tracker"
+  },
+  {
+   "id": "interview",
+   "text": "Interview scheduled at Wayfair on 15 Dec 11 AM. Join via Zoom link in email."
+  },
+  {
+   "id": "nqt",
+   "text": "TCS NQT registration closes tonight. Register on the official NextStep portal."
+  },
+  {
+   "id": "phonepe-recv",
+   "text": "Payment of Rs 450 received from RAMESH via UPI. -PhonePe"
+  },
+  {
+   "id": "maintenance",
+   "text": "Electricity supply will be interrupted tomorrow 10 AM to 2 PM due to maintenance work in Ward 12. -APSPDCL"
+  },
+  {
+   "id": "axis-warn",
+   "text": "Dear Customer, never share your card number, CVV or OTP with anyone. Bank never asks for these. -Axis Bank"
+  },
+  {
+   "id": "hi-otp-ok",
+   "text": "Aapka OTP 4521 hai. Kisi ke saath share na karein. -SBI"
+  },
+  {
+   "id": "te-otp-ok",
+   "text": "Mee OTP 6612. Evvariki cheppakandi. -Union Bank"
+  },
+  {
+   "id": "hostel",
+   "text": "Ammi I reached hostel, will call at night"
+  },
+  {
+   "id": "infosys-hr",
+   "text": "Hi, this is Ravi from HR at Infosys. Your interview is on Monday at 10. Please bring your ID proof."
+  },
+  {
+   "id": "aadhaar-copy",
+   "text": "Hey can you send me your Aadhaar copy for the hostel form, warden asked"
+  },
+  {
+   "id": "scholarship",
+   "text": "Rs.5,000 credited to your a/c XX4567 by NEFT from GPREC SCHOLARSHIP. -Canara Bank"
+  },
+  {
+   "id": "swiggy",
+   "text": "Your Swiggy order is on the way! Call delivery partner on 9876543210 if needed"
+  },
+  {
+   "id": "lunch",
+   "text": "Lunch at 1? I'll pay this time"
+  },
+  {
+   "id": "fastag-low",
+   "text": "Your FASTag balance is low. Recharge via your bank app to avoid double toll."
+  },
+  {
+   "id": "zomato",
+   "text": "Your Zomato refund of Rs 220 is being processed and will reach in 5-7 days."
+  },
+  {
+   "id": "fee",
+   "text": "Dear Parent, fee payment for Semester 6 is due by 31 Dec. Pay at college portal. -GPREC"
+  },
+  {
+   "id": "irctc-refund",
+   "text": "IRCTC: Your refund of Rs 340 for PNR 4512345678 has been processed."
+  },
+  {
+   "id": "meet",
+   "text": "Click the link to join today's Google Meet class: https://meet.google.com/abc-defg-hij"
+  },
+  {
+   "id": "cibil",
+   "text": "Your CIBIL score has been updated. View on the official CIBIL app."
+  },
+  {
+   "id": "work-from-home",
+   "text": "Team, tomorrow is work from home for everyone. Standup at 10 on Teams."
+  },
+  {
+   "id": "placement",
+   "text": "Placement drive: Wayfair registration closes today 5 PM. Fill the form shared by the T&P cell."
+  },
+  {
+   "id": "kbc-show",
+   "text": "Did you watch KBC last night? That contestant won 50 lakh!"
+  }
+ ]
+}

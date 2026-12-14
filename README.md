@@ -15,8 +15,8 @@ The help that actually saves money is free: call 1930, report on cybercrime.gov.
 
 ## What it does
 
-- **Message check:** paste a message or a screenshot of one. It names the scam type, quotes the exact words that matched, and says what to do. It never says a message is genuine, only that it found no known pattern. "Do not share your OTP" is not flagged; "share your OTP" is.
-- **Link and QR check:** every link gets one of four labels: *scam*, *suspicious*, *unverified* or *official*. "Scam" needs specific evidence, such as a bank's name hidden inside another domain, lookalike letters in a bank name, a raw IP address, or an app download. A link with no evidence either way is *unverified*, never "safe".
+- **Message check:** paste a message or a screenshot of one. It names the scam type, quotes the exact words that matched, and says what to do. It never says a message is genuine, only that it found no known pattern. "Do not share your OTP" is not flagged; "share your OTP" is. It reads common typos and shorthand ("ur a/c will be blokced, pls verfy"), Hinglish and Telugu typed in English letters, checks every link in the message, and reads long pastes in overlapping windows. The reply is short: the verdict, the two strongest reasons, and one next step. A greeting gets a short introduction, not a verdict.
+- **Link and QR check:** every link gets one of four labels: *scam*, *suspicious*, *unverified* or *official*. "Scam" needs specific evidence, such as a bank's name hidden inside another domain, lookalike letters in a bank name, a raw IP address, or an app download. Well-known sites (banks, UPI apps, government, telecoms, shopping, Google, Microsoft and others) are named as *official*. A page on a service where anyone can publish (Google Sites, Forms, Drive files, S3, Firebase, GitHub Pages, Netlify and similar) is never *official*, and a bank's name on one is treated as impersonation. A link it doesn't know gets *unverified* with a reason that leans one way ("no warning signs, but not a site I know"), never "safe".
 - **Assistant:** ask in English, Hindi, or Hindi and Telugu typed in English letters. It is rule-based: it matches your words to known situations and walks you through the next steps.
 - **Screenshot reading:** text is read from the image inside the browser (English and Hindi), not on a server.
 - **Learn the patterns:** digital arrest, UPI and QR tricks, OTP and KYC scams, investment groups, loan apps, and what to do in the first 60 minutes after a fraud.
@@ -40,7 +40,7 @@ The reasons behind each choice, including what I rejected, are written up as twe
 
 ## Tests
 
-`npm test` runs 563 tests. They include:
+`npm test` runs 577 tests. They include:
 
 - Unit tests for each rule.
 - Property tests, for example: adding text to a scam message never lowers its score.
@@ -55,13 +55,32 @@ I also broke guards on purpose to check that a test fails each time, and fixed t
 | What | Result | Re-run with |
 |---|---|---|
 | Privacy lock | From inside a real page in Chrome, 9 kinds of request to another site (fetch, image, script, frame and others) were tried. All 9 were blocked | `npm run audit:pages` |
-| Speed | 95 of 100 checks finish within 0.2 ms on a laptop, and 1.5 ms with the CPU slowed 6x to act like a slower phone | `npm run bench:latency` |
+| Speed | 95 of 100 checks finish within 0.2 ms on a laptop, and 1.5 ms with the CPU slowed 6x to act like a slower phone. Measured in the browser before the December 2026 rework; in Node after it, a message takes about 0.6 ms (median) and 1 to 2 ms (95th percentile) | `npm run bench:latency`, `npm run eval` |
 | Hindi, Hinglish and Telugu wording | On 72 messages I wrote: 40 of 40 scams flagged, 0 of 32 genuine messages flagged | `node --test tests/hinglish.test.js` |
 | QR codes | 90 to 94% of photographed codes read correctly; no false alarms on 188 pictures without a QR code | `npm run bench:qrcorpus` |
 | Assistant | On 185 questions written after the rules were frozen: 133 of 155 in-scope questions answered correctly, 28 of 30 out-of-scope questions correctly declined | `node --test tests/knowledge.test.js` |
 | Rebuild | The shipped model retrains from pinned public data to a byte-identical file (SHA-256 `bf96eb26eca8…`) | `npm run model:reproduce` |
 
 Most of these test sets were written by me, so they show the rules work as designed, not how well they work on real messages from strangers.
+
+### Accuracy on my hand-written sets
+
+`npm run eval` prints a confusion matrix, precision, recall, F1 and latency for each set. Before = the code before the December 2026 rework, after = now.
+
+| Set | Before: precision / recall / F1 | After: precision / recall / F1 | Genuine messages wrongly flagged |
+|---|---|---|---|
+| Stress set, 60 scams and 42 genuine (I tuned the rules on it) | 90.5% / 63.3% / 74.5% | 100% / 100% / 100% | 4 → 0 |
+| Held-out set, 60 scams and 45 genuine, clean wording | 87.9% / 48.3% / 62.4% | 100% / 76.7% / 86.8% | 4 → 0 |
+| Held-out set, 30 scams and 25 genuine, typos, Hinglish, Telugu-English | 100% / 40.0% / 57.1% | 100% / 73.3% / 84.6% | 0 → 0 |
+| Links, 60 real and 60 phishing | 100% / 83.3% / 90.9% | 100% / 98.3% / 99.2% | real sites named as real: 25 → 60 of 60 |
+
+How to read this honestly:
+
+- **The stress-set 100% is not a result.** I tuned on that set, so it only shows the rules do what I wrote them to do.
+- **The held-out sets are the fairer number.** They were written before the tuning and kept out of it. They are still my own writing, so they are easier than real scams from strangers.
+- **The link set is weaker evidence than the held-out sets.** Some of its links were written after the link checker changed.
+- **Still missed on the held-out sets:** Hindi-script OTP and sextortion messages, IPO and crypto investment pitches, fake rent and insurance offers, gift-card asks, and WhatsApp vote-link and "forward this code" tricks. Run `npm run eval -- -v` to list every miss.
+- **Links are checked offline.** A brand-new phishing domain with an ordinary name can't be proven good or bad from its address alone, so the answer says it is unknown and gives the reason. There is no Safe Browsing or PhishTank lookup: an API key in a static site with no backend would be public. The domain endings list is a short custom list, not the full Public Suffix List, to keep the page small.
 
 ## What it does not claim
 
@@ -78,11 +97,13 @@ Every result comes with a 95% range (a Wilson score interval), so a small sample
 | Random split vs. split that keeps duplicates together | 10.7% of the random split's test messages were also in training. It reported 97.1% precision; with duplicates kept together it fell to 94.0% (cross-validation) and 89.7% (test split). |
 | Small word-weight model, held-out test | precision 89.7% [83.1–93.9], recall 95.0% [89.4–97.7] |
 | Same model at a 1% scam rate | **fails** the gate: adjusted precision 43.2% against a 90% target |
-| **The shipped keyword rules on 153 real phishing texts they were never written for** | **caught none: recall 0.0% [0.0–2.4]** |
+| **The shipped keyword rules (as of 4 Oct 2026) on 153 real phishing texts they were never written for** | **caught none: recall 0.0% [0.0–2.4]** |
 | Domain model on 40,449 unseen domains | AUC 0.768 [0.761–0.775] (1.0 is perfect, 0.5 is guessing). That's why it is only used as a hint |
 | Message check on the same texts | flags 20.9% [15.2–28.0] as suspicious or worse, with 0.5% [0.1–1.7] false alarms. Weak, because these texts are English and the rules target Indian scam types |
 | Link check on the same texts | only 39.2% of the phishing texts contain a link at all, which limits any link checker. Recall at "scam" 0.7% [0.1–3.6], false alarms 0.0% [0.0–0.9] |
 | Word-weight model on the same texts | recall 100% [97.6–100], false alarms 2.5% [1.4–4.5], adjusted precision 28.6%: fails the gate |
+
+The message-check and link-check rows were measured on the rules as they were on 4 Oct 2026. They have not been re-run since the December 2026 rework, so they may now be out of date. Re-run with `node mlops/benchmarks/run_external.js` (it downloads both public datasets).
 
 Treat the last row with suspicion. In that dataset phishing texts are long and genuine texts are short, so message length alone scores AUC 0.884. The model's high score mostly reflects that, not skill.
 
@@ -92,7 +113,7 @@ To compare two detectors on the same messages, the gate uses a McNemar test, whi
 
 1. **Collect 200 real, scrubbed messages** with `npm run data:add`. I planned this for 7 Nov 2026, and it hasn't happened yet.
 2. Run the gate on those messages to get the first real accuracy number, and tune the rules only against that set.
-3. **Known gaps:** the rules miss some scam types (prize and lottery, parcel and customs, card block, earn-daily tasks); offline mode and screenshot reading are untested on real phones; some figures on `tips.html` and `data.html` are not yet checked against sources (tracked in [docs/CLAIMS.md](docs/CLAIMS.md)); a few stock photos still load from Unsplash.
+3. **Known gaps:** the rules still miss some scam types (Hindi-script OTP asks, IPO and crypto pitches, fake rent and insurance offers, gift-card asks); the public-dataset numbers above predate the December 2026 rule changes; offline mode and screenshot reading are untested on real phones; some figures on `tips.html` and `data.html` are not yet checked against sources (tracked in [docs/CLAIMS.md](docs/CLAIMS.md)); a few stock photos still load from Unsplash.
 
 ## Run it
 
