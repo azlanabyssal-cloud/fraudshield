@@ -39,13 +39,16 @@ test('short brand names are matched as names, not as letters: ordinary words tha
 
 test('a brand\'s own regional sites and unusual endings are not accused, while a real hijack of the same official name still is', () => {
   for (const host of ['amazon.com.au', 'amazon.com.br', 'amazon.de', 'amazon.co.uk', 'www.amazon.co.jp']) assert.equal(L.analyzeUrl('https://' + host + '/').level, 'official', host);
-  assert.equal(L.analyzeUrl('https://amazon.care/').level, 'suspicious', 'the ending is not a pressure word');
+  // Amazon owns hundreds of domains, so its bare name on another ending is a named caution, not a warning (real top sites: amazon.dev, amazon.co.za)
+  const care = L.analyzeUrl('https://amazon.care/'); assert.equal(care.level, 'unverified', 'the ending is not a pressure word'); assert.match(care.headline, /Amazon/);
   for (const host of ['amazon.com.attacker.xyz', 'amazon.com.verify-now.top', 'sbi.co.in.kyc-update.xyz', 'hdfcbank.com.secure-login.top']) assert.equal(L.analyzeUrl('https://' + host + '/').level, 'scam', host);
   assert.equal(L.analyzeUrl('https://hdfc-care.top/').level, 'scam', 'but "care" inside the name still counts');
 });
 
-test('a brand name merely inside a longer label is a warning, and becomes a scam only with more evidence beside it', () => {
-  assert.equal(L.analyzeUrl('https://amazonia-travel.com/').level, 'suspicious'); assert.equal(L.analyzeUrl('https://amazonia-travel.top/').level, 'suspicious');
+test('a brand name merely inside a longer label is a caution, a warning with more beside it, and a scam only with strong evidence', () => {
+  // Letters inside a longer word are only half a sign: on real top sites they were mostly the brand's own or unrelated (hicloudcam, googleusercontent)
+  for (const u of ['https://amazonia-travel.com/', 'https://amazonia-travel.top/']) { const r = L.analyzeUrl(u); assert.equal(r.level, 'unverified', u); assert.match(r.headline, /Amazon/, u); }
+  assert.equal(L.analyzeUrl('https://amazonia-verify-login.top/').level, 'suspicious', 'with pressure words and a cheap ending beside it, it is a warning');
   assert.equal(L.analyzeUrl('https://hdfcbank.xyz/').level, 'scam', 'the bank\'s own name on a cheap ending');
   assert.equal(L.analyzeUrl('https://hdfcbank.net/').level, 'suspicious', 'the bank\'s own name alone is a warning, not yet an accusation');
 });
