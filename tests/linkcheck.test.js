@@ -24,7 +24,7 @@ test('scam patterns: hidden destination, hijacked official names, lookalikes wit
 test('weak signals alone are only "suspicious", and an unknown address is "unverified", never "official" or "scam"', () => table([
   ['https://hdfcbnak.com/netbanking', 'suspicious', 'misspelled brand'], ['https://example.com/app.apk', 'suspicious', 'app-file download'],
   ['https://random-shop.com', 'unverified', 'nothing to go on'], ['https://example.info', 'unverified', 'an ending alone proves nothing'], ['https://my-local-sweets.club', 'unverified', 'an ending alone proves nothing'],
-  ['https://bit.ly/3abc', 'unverified', 'shortened'], ['https://www.google.com/search?q=sbi', 'unverified', 'brand only in the query'], ['https://axis-physio.com', 'unverified', 'not a bank name']]));
+  ['https://bit.ly/3abc', 'unverified', 'shortened'], ['https://www.google.com/search?q=sbi', 'official', 'Google\'s own address; a bank\'s name in the query is not impersonation'], ['https://axis-physio.com', 'unverified', 'not a bank name']]));
 
 test('short brand names are matched as names, not as letters: ordinary words that happen to contain them are left alone', () => {
   // each of these was a real false alarm on a legitimate domain in the training split of the phishing corpus
@@ -157,7 +157,8 @@ test('a brand named in a short folder of someone else\'s address is how a phishi
 test('a link that forwards to another address is judged by where it ends up, and the worse verdict wins', () => {
   const wrapped = lv('https://www.google.com/url?q=https://sbi-kyc-update.tk/login'); assert.equal(wrapped.level, 'scam'); assert.ok(wrapped.codes.includes('forwards-to')); assert.equal(wrapped.forwardsTo, 'sbi-kyc-update.tk'); assert.match(wrapped.reasons[0], /only a doorway/);
   const bank = lv('https://sbi.co.in/login?next=https://evil-claim.tk'); assert.notEqual(bank.level, 'official', 'a real bank page that sends you elsewhere is not "official"'); assert.ok(bank.codes.includes('forwards-to'));
-  assert.equal(lv('https://accounts.google.com/signin?continue=https://mail.google.com').level, 'unverified', 'forwarding to something harmless does not raise it');
+  assert.equal(lv('https://accounts.google.com/signin?continue=https://mail.google.com').level, 'official', 'Google forwarding to Google is still Google');
+  assert.equal(lv('https://accounts.google.com/signin?continue=https://random-shop.com').level, 'unverified', 'an official page that forwards somewhere unknown is not official');
   assert.equal(lv('https://www.bing.com/search?q=https://sbi.co.in').codes.includes('forwards-to'), false, 'a search for an address is not a forward');
   const deep = lv('https://a.example/r?u=' + encodeURIComponent('https://b.example/r?u=' + encodeURIComponent('https://c.example/r?u=https://sbi-kyc.tk/')));
   assert.ok(deep.codes.includes('forwards-to'), 'two hops are followed'); assert.doesNotThrow(() => lv('https://a.example/?u=https://a.example/?u=https://a.example/?u=https://a.example/?u=https://a.example/'), 'and a long chain stops');

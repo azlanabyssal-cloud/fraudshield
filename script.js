@@ -1415,12 +1415,16 @@ document.addEventListener('DOMContentLoaded', () => {
       remember({ kind: 'message', level: v.level, family: v.family, intent: v.intent, headline: v.headline, evidence: v.evidence });
       track({ kind: 'message', level: v.level, family: v.family, rules: v.codes, ms: lastMessageMs });
       emitMood({ reaction: v.level === 'scam' ? 'scam' : 'curious' });
-      const scam = v.level === 'scam', why = v.evidence.slice(0, 4).map(e => '• "' + e.quote + '": ' + e.label).join('\n');
+      // Short on purpose: the verdict, the two strongest reasons in one sentence each, and the one step that matters now.
+      // The full explanation is one tap away ("Walk me through what to do"); a wall of text on a phone is not read.
+      const firstSentence = t => (String(t).match(/^.*?[.!?](?=\s|$)/) || [String(t)])[0];
+      const strongest = [...v.evidence].sort((a, b) => b.weight - a.weight).slice(0, 2);
+      const scam = v.level === 'scam', why = strongest.map(e => '• "' + e.quote + '": ' + firstSentence(e.label)).join('\n');
       botSay([
         (scam ? '🚫 ' : '⚠️ ') + v.headline,
         'What gave it away:\n' + why,
-        v.next.join(' ')
-      ], {
+        v.next[0] || ''
+      ].filter(Boolean), {
         urgent: scam, noMenuChip: true,
         cta: scam ? [{ label: '📞 Paid or shared details? Call 1930', href: 'tel:1930' }] : undefined,
         options: [
@@ -1492,7 +1496,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const introducedName = extractIntroducedName(text);
       if (introducedName) {
         state.userName = introducedName; persist();
-        botSay(['Nice to meet you, ' + introducedName + "! I'll remember that for our chat."], { options: buildMainMenuOptions(), noMenuChip: true });
+        botSay(['Nice to meet you, ' + introducedName + ". I'm FraudShield. Paste any message, link or QR code and I'll check it for scam signs, or tell me what happened."], { options: buildMainMenuOptions(), noMenuChip: true });
         return;
       }
 
@@ -1533,7 +1537,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     function greet() {
-      botSay(["Hi — I'm the FraudShield Assistant. Type what happened, paste a link, or share a screenshot or QR code, and I'll guide you step by step."], { onDone: showMainMenu, noMenuChip: true });
+      botSay(["Hi, I'm FraudShield. Paste a message, link or QR code and I'll check it for scam signs, or tell me what happened."], { onDone: showMainMenu, noMenuChip: true });
     }
 
     function handleUserInput(rawText) {
