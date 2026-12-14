@@ -82,6 +82,26 @@ How to read this honestly:
 - **Still missed on the held-out sets:** Hindi-script OTP and sextortion messages, IPO and crypto investment pitches, fake rent and insurance offers, gift-card asks, and WhatsApp vote-link and "forward this code" tricks. Run `npm run eval -- -v` to list every miss.
 - **Links are checked offline.** A brand-new phishing domain with an ordinary name can't be proven good or bad from its address alone, so the answer says it is unknown and gives the reason. There is no Safe Browsing or PhishTank lookup: an API key in a static site with no backend would be public. The domain endings list is a short custom list, not the full Public Suffix List, to keep the page small.
 
+### Real-world test (December 2026)
+
+My hand-written sets above are easy. So I also ran the checker on data I did not write: the UCI SMS Spam corpus (English, about 2011), phishing links from the public OpenPhish feed, and popular-site names from the Cisco Umbrella list. I split each into a **fix set**, which I looked at while changing the rules, and a **test set**, which I never looked at until the end. The phishing test links are from a later month than the fix links, and no site appears in both. Only the test-set numbers below count.
+
+| Test set (untouched) | Before the rework | After the first rework (PR 24) | Now |
+|---|---|---|---|
+| SMS spam caught (387 spam, 2,400 genuine) | 4.7%, 4 false warnings | 5.9%, 2 false warnings | **22.5%, 2 false warnings** |
+| Phishing links warned (1,000 sites) | 2.9% | 7.1% | **40.5%** |
+| Popular sites wrongly warned (908) | 1.5% | 9.5% | **1.8%** |
+| Indian sites wrongly warned (300 .in) | 0 | 2 | **0** |
+| Popular apps on free hosts wrongly warned (974) | 0.0% | 2.7% | **3.3%** |
+| Phishing links called "official" | 1 | 0 | **0** |
+
+What these numbers do and don't say:
+- **Most real scams still get through.** 3 of 4 spam texts and 6 of 10 phishing links get no warning. They usually say "I don't know this site" or "no known scam pattern", never "safe".
+- **The site lists are DNS names, not pages people get sent.** Many are content-delivery and cloud plumbing (for example `*.akamaiedge.net`). All 16 popular sites wrongly warned are names like that, which nobody is sent in a message.
+- **There is a bias toward phishing in the link test.** I wrote the popular sites as `https://` links, while some phishing links are plain `http://`.
+- **The SMS corpus is old and English.** It says nothing about Hindi or Hinglish scams, or about 2026 tricks.
+- **One change came after seeing the test set.** A phishing page on `cloudapp.azure.com` was called official, because customers rent names there. I fixed that, and `goo.gl` is now treated as a short link. Nothing else was changed after the test run.
+
 ## What it does not claim
 
 FraudShield makes **no claim about accuracy on real Indian scam messages**. That needs a labelled set of real messages, and it doesn't exist yet. Until it does, the evaluation gate reports `NO_EVIDENCE` and fails.

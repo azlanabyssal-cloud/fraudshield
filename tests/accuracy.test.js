@@ -70,7 +70,7 @@ test('link bug 3: a scam padded past 4,000 characters is still read', () => {
 test('real links are called real, including short ones, and unknown ones get a verdict that leans one way', () => {
   for (const u of ['https://meet.google.com/abc', 'https://youtu.be/x', 'https://github.com/a/b', 'https://www.linkedin.com/in/x', 'https://zoom.us/j/1', 'https://www.dhl.com/in-en', 'https://gprec.ac.in', 'https://echallan.parivahan.gov.in']) assert.equal(L.analyzeUrl(u).level, 'official', u);
   const plain = L.analyzeUrl('https://random-shop.com');
-  assert.equal(plain.level, 'unverified'); assert.match(plain.headline, /No warning signs/); assert.doesNotMatch(plain.headline, /either way/);
+  assert.equal(plain.level, 'unverified'); assert.match(plain.headline, /I don't know this site/); assert.doesNotMatch(plain.headline, /No warning signs/); assert.doesNotMatch(plain.headline, /either way/);
   for (const u of ['https://dhl-in-delivery.com/pay', 'https://echallan-parivahan.in/pay', 'https://fedex-customs-clearance.com/pay']) assert.notEqual(L.analyzeUrl(u).level, 'unverified', u);
 });
 

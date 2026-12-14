@@ -1467,6 +1467,8 @@ document.addEventListener('DOMContentLoaded', () => {
         return;
       }
       if (justALink(text, linkMatch)) { respondToLink(linkMatch); return; }
+      // A bare phone number, UPI ID or "javascript:" link pasted on its own is a thing to check, not a question: the link checker reads all three.
+      if (/^\s*(?:(?:\+?91[\s-]?)?[6-9]\d{4}[\s-]?\d{5}|(?:\+|00)\d[\d\s-]{7,14}|[a-z0-9._-]{2,}@[a-z][a-z0-9]{1,}|(?:javascript|data|vbscript):\S+)\s*$/i.test(text)) { respondToLink(text.trim()); return; }
       const pasted = DESCRIBING_SELF.test(text) ? null : analyzeMessage(text);
       if (pasted && pasted.level !== 'nothing') { respondToMessage(pasted); return; }
       if (linkMatch) { respondToLink(linkMatch); return; }
