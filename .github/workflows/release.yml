@@ -21,7 +21,7 @@ jobs:
         run: npm run check
       - name: Every control, clicked in a real Chrome
         run: npm run ux:clicks
-      - name: Field evidence (blocking: no evidence, no release)
+      - name: "Field evidence (blocking: no evidence, no release)"
         run: node mlops/run.js --strict
 
   build:
